@@ -19,12 +19,10 @@ import reactjs from "./tech/reactjs.png";
 import redux from "./tech/redux.png";
 import tailwind from "./tech/tailwind.png";
 import typescript from "./tech/typescript.png";
-import threejs from "./tech/threejs.svg";
 import Python from "./tech/Python.png";
 import cpp from "./tech/cpp.png";
 import java from "./tech/java.png";
 import sql from "./tech/sql.png";
-import llm from "./tech/llm.png";
 
 import cityu from "./company/cityu.png";
 import Hall9 from "./company/Hall9.png";
@@ -56,12 +54,10 @@ export {
   redux,
   tailwind,
   typescript,
-  threejs,
   Python,
   cpp,
   java,
   sql,
-  llm,
   cityu,
   Hall9,
   kidzpass,
