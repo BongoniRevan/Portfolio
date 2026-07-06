@@ -13,6 +13,18 @@
   color-scheme: dark;
 }
 
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  background: #050816;
+}
+
+body {
+  color: #f3f3f3;
+}
+
 .hash-span {
   margin-top: -100px;
   padding-bottom: 100px;
