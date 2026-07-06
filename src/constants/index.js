@@ -8,17 +8,12 @@ import {
   html,
   css,
   reactjs,
-  redux,
   tailwind,
   nodejs,
   mongodb,
   git,
   figma,
   docker,
-  meta,
-  starbucks,
-  tesla,
-  shopify,
   cityu,
   Hall9 as hall9,
   kidzpass,
@@ -26,12 +21,10 @@ import {
   carrent,
   jobit,
   tripguide,
-  threejs,
     Python,
     cpp,
     java,
     sql,
-    llm,
 } from "../assets";
 
 export const navLinks = [
@@ -69,10 +62,6 @@ const services = [
 ];
 
 const technologies = [
-  {
-    name: "LLM",
-    icon: llm,
-  },
   {
     name: "HTML 5",
     icon: html,

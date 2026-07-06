@@ -5,7 +5,13 @@ import * as random from "maath/random/dist/maath-random.esm";
 
 const Stars = (props) => {
   const ref = useRef();
-  const [sphere] = useState(() => random.inSphere(new Float32Array(5000), { radius: 1.2 }));
+  const [sphere] = useState(() => {
+    const positions = random.inSphere(new Float32Array(6000), { radius: 1.2 });
+    // #region agent log
+    fetch('http://127.0.0.1:7895/ingest/f5d1f14a-2e2e-4170-b254-ff16fb9a3e82',{method:'POST',headers:{'Content-Type':'application/json','X-Debug-Session-Id':'3409f7'},body:JSON.stringify({sessionId:'3409f7',location:'Stars.jsx:sphere',message:'Stars positions generated',data:{length:positions.length,divisibleBy3:positions.length%3===0,hasNaN:Array.from(positions).some(Number.isNaN)},timestamp:Date.now(),hypothesisId:'A',runId:'post-fix'})}).catch(()=>{});
+    // #endregion
+    return positions;
+  });
 
   useFrame((state, delta) => {
     ref.current.rotation.x -= delta / 10;
