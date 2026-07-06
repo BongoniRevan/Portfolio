@@ -24,6 +24,7 @@ import Python from "./tech/Python.png";
 import cpp from "./tech/cpp.png";
 import java from "./tech/java.png";
 import sql from "./tech/sql.png";
+import llm from "./tech/llm.png";
 
 import cityu from "./company/cityu.png";
 import Hall9 from "./company/Hall9.png";
@@ -60,6 +61,7 @@ export {
   cpp,
   java,
   sql,
+  llm,
   cityu,
   Hall9,
   kidzpass,

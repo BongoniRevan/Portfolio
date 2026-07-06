@@ -31,6 +31,7 @@ import {
     cpp,
     java,
     sql,
+    llm,
 } from "../assets";
 
 export const navLinks = [
@@ -68,6 +69,10 @@ const services = [
 ];
 
 const technologies = [
+  {
+    name: "LLM",
+    icon: llm,
+  },
   {
     name: "HTML 5",
     icon: html,
