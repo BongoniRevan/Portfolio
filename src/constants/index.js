@@ -18,13 +18,13 @@ import {
   Hall9 as hall9,
   kidzpass,
   scanInfinity,
-  carrent,
-  jobit,
-  tripguide,
-    Python,
-    cpp,
-    java,
-    sql,
+  Python,
+  cpp,
+  java,
+  sql,
+  personal_finance_dashboard,
+  rag_powered_ai_chatbot,
+  hall_9_residence_website,
 } from "../assets";
 
 export const navLinks = [
@@ -197,7 +197,7 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: carrent,
+    image: personal_finance_dashboard,
     source_code_link: "https://github.com/BongoniRevan",
   },
   {
@@ -218,7 +218,7 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: jobit,
+    image: rag_powered_ai_chatbot,
     source_code_link: "https://github.com/BongoniRevan",
   },
   {
@@ -239,7 +239,7 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: tripguide,
+    image: hall_9_residence_website,
     source_code_link: "https://github.com/BongoniRevan",
   },
 ];

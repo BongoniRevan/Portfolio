@@ -16,7 +16,6 @@ import javascript from "./tech/javascript.png";
 import mongodb from "./tech/mongodb.png";
 import nodejs from "./tech/nodejs.png";
 import reactjs from "./tech/reactjs.png";
-import redux from "./tech/redux.png";
 import tailwind from "./tech/tailwind.png";
 import typescript from "./tech/typescript.png";
 import Python from "./tech/Python.png";
@@ -29,9 +28,9 @@ import Hall9 from "./company/Hall9.png";
 import kidzpass from "./company/kidzpass.png";
 import scanInfinity from "./company/scanInfinity.png";
 
-import carrent from "./personal_finance_dashboard.png";
-import jobit from "./rag_ai_chatbot.png";
-import tripguide from "./Hall.png";
+import personal_finance_dashboard from "./personal_finance_dashboard.png";
+import rag_powered_ai_chatbot from "./rag_ai_chatbot.png";
+import hall_9_residence_website from "./Hall.png";
 
 export {
   logo,
@@ -51,7 +50,6 @@ export {
   mongodb,
   nodejs,
   reactjs,
-  redux,
   tailwind,
   typescript,
   Python,
@@ -62,11 +60,7 @@ export {
   Hall9,
   kidzpass,
   scanInfinity,
-  cityu as meta,
-  Hall9 as starbucks,
-  kidzpass as tesla,
-  scanInfinity as shopify,
-  carrent,
-  jobit,
-  tripguide,
+  personal_finance_dashboard,
+  rag_powered_ai_chatbot,
+  hall_9_residence_website,
 };
